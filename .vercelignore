@@ -1,0 +1,16 @@
+private/
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.csv
+*.xlsx
+*.pdf
+*.log
+*.sqlite*
+*.html
+*.zip
+*.tsbuildinfo
+.DS_Store
+.pnpm-store/

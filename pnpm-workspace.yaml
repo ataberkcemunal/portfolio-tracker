@@ -1,0 +1,3 @@
+# esbuild ikili dosyası platform paketinden gelir. Kurulum betiği gerekmez.
+allowBuilds:
+  esbuild: false

@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+scanner=$(git rev-parse --git-path gitleaks)
+if ! test -x "$scanner"; then scanner=gitleaks; fi
+umask 077
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/"
+node scripts/privacy.mjs "$snapshot"
+"$scanner" dir --redact --no-banner "$snapshot"
