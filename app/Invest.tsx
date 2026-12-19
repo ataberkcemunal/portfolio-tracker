@@ -442,7 +442,7 @@ export function Positions({ v }: { v: View }) {
                           {t.price
                             ? (t.price.currency === "TRY" || t.usd ? "" : unit(t.price) + " · ") +
                               moment(t.price) +
-                              (t.group === "BIST" || t.group === "TEFAS Fon" ? " · " + (t.price.rank === 0 ? "İşlem" : t.price.rank === 1 ? "Kayıt" : t.price.quality === "NAV" ? "Son NAV" : quality(t.price)) : "") +
+                              (t.group === "BIST" || t.group === "TEFAS Fon" ? " · " + (t.price.rank === 0 ? "İşlem" : t.price.rank === 1 ? "Kayıt" : t.price.quality === "NAV" ? "Son Fiyat" : quality(t.price)) : "") +
                               (age(t.price) ? " · Eski" : "")
                             : "Fiyat yok"}
                         </small>
